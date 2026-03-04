@@ -1,3 +1,6 @@
-document.getElementById("btn").addEventListener("click", function() {
-    alert("Button berhasil diklik!");
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+    navLinks.classList.toggle("show");
 });

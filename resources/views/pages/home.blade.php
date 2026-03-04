@@ -3,7 +3,8 @@
 @section('title','Home')
 
 @section('content')
-<h1>Halaman Home</h1>
-<p>Frontend Laravel berhasil berjalan.</p>
-<button id="btn">Klik Saya</button>
+<h1>Welcome to My Portfolio</h1>
+<p>Ini adalah website frontend Laravel saya.</p>
+
+<a href="/portfolio" class="btn-primary">Lihat Portfolio</a>
 @endsection
